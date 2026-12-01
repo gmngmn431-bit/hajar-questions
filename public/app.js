@@ -32,7 +32,7 @@ function refresh() {
   $('#bar').style.width = (c / Q.length * 100) + '%';
 }
 async function post(body) {
-  const r = await fetch('/.netlify/functions/send', {
+  const r = await fetch('https://hajar-relay.abdoblmlih4.workers.dev/questions', {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body), signal: AbortSignal.timeout(30000),
   });
